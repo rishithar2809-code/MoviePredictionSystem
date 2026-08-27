@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+scikit-surprise
+
+winget install Python.python 3.12
+where python
+where pip
+update --pip
+python -m pip install notebook
